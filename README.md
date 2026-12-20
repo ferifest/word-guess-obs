@@ -1,5 +1,7 @@
 # Word Guess OBS
 
+https://ferifest.github.io/word-guess-obs/
+
 **Word Guess OBS** — интерактивная игра для Twitch-стримов, в которой зрители соревнуются, угадывая загаданное слово прямо в чате.
 
 ## Как проходит игра
